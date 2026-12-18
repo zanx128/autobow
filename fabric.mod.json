@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autobow",
+  "version": "${version}",
+  "name": "Auto Bow",
+  "description": "Tahan klik kanan dengan bow biasa: panah keluar terus-menerus tanpa klik satu-satu.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.autobow.AutoBowMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
