@@ -4,11 +4,12 @@
   "version": "${version}",
   "name": "Auto Bow",
   "description": "Tahan klik kanan dengan bow biasa: panah keluar terus-menerus tanpa klik satu-satu.",
-  "authors": ["You"],
+  "authors": ["zanx"],
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
-    "main": ["com.example.autobow.AutoBowMod"]
+    "main": ["com.example.autobow.AutoBowMod"],
+    "client": ["com.example.autobow.AutoBowClient"]
   },
   "depends": {
     "fabricloader": ">=0.18.0",
